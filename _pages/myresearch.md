@@ -18,9 +18,9 @@ nav_order: 5
 
 * *Symmetric Spectral Reciprocity for GL(2) and Uniform Subconvexity*, (2026), 73 pages. \[[arXiv](https://arxiv.org/abs/2607.04476)\] 
 
-* (with Peter Humphries) *Rankin-Selberg Subconvexity via Spectral Reciprocity*, (2026), 134 pages. \[[arXiv](https://arxiv.org/pdf/2606.11451)\] 
+* (with Peter Humphries) *Rankin-Selberg Subconvexity via Spectral Reciprocity*, (2026), 134 pages. \[[arXiv](https://arxiv.org/abs/2606.11451)\] 
 
-* *Spectral Reciprocity: A Fourier--Analytic Approach*, (2025), 169 pages. \[[arXiv](https://arxiv.org/abs/2512.03305)\] 
+* *Spectral Reciprocity: A Fourier--Analytic Approach*, (2025), 170 pages. \[[arXiv](https://arxiv.org/abs/2512.03305)\] 
 
 *  (with Zhining Wei and Shifan Zhao) *Low-lying Zeros of Hilbert Modular L-functions Weighted by Powers of Central L-values*, (2025), 37 pages. \[[arXiv](https://arxiv.org/pdf/2508.18469)\] 
 
